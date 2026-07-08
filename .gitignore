@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+catboost_info/
+.ipynb_checkpoints/
+.DS_Store
+*.csv
+*.npy
+paper pdf/
